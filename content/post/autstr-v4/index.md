@@ -22,6 +22,12 @@ content_meta:
   trending: true
 
 math: true
+
+# Releases this post announces (read by .github/scripts/release_posts.py)
+releases:
+  - fariedabuzaid/AutStr@v3.0.0
+  - fariedabuzaid/AutStr@v3.1.0
+  - fariedabuzaid/AutStr@v4.0.0
 ---
 
 <style>
