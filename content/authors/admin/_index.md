@@ -66,7 +66,7 @@ work:
     company_logo: ''
     date_start: 2026-08-15
     summary: |
-      Applied research on a production voice-AI product: voice and audio AI, conversational AI and agentic systems.
+      Applied research on AI voice agents in production telephony: evaluation and reliability, and end-to-end speech models for the next generation.
   - position: Researcher (Real-Time Speech-to-Speech Translation)
     company_name: DeepL
     company_url: 'https://www.deepl.com/'
@@ -164,4 +164,4 @@ awards:
       Awarded for outstanding exam results.
 
 ---
-Faried Abu Zaid is a Senior AI Researcher at sipgate, where he works on voice and audio AI, conversational AI and agentic systems; before that, he worked on voice AI for real-time speech translation at DeepL, training the underlying large-scale models. He holds a Dr. rer. nat. in Computer Science from RWTH Aachen University, and his research spans artificial intelligence, machine learning and the mathematical foundations of computer science — from automata and logic to probabilistic and scientific machine learning. He has taught Machine Learning, Automata Theory and Logic at TU Ilmenau and the appliedAI Institute for Europe. Faried maintains open-source scientific libraries, among them AutStr for automatic structures and CJD-Flows for normalizing flows, and contributes to the academic community through research, teaching, mentorship and peer review for NeurIPS (Top Reviewer 2026), ICLR, AAAI and ICML.
+Faried Abu Zaid is a Senior AI Researcher at sipgate, where he works on conversational voice agents — AI systems that listen, reason and act in real-time phone conversations — from evaluating their reliability in production to next-generation end-to-end speech models. Before that, he trained large-scale models for real-time speech translation at DeepL. He holds a Dr. rer. nat. in Computer Science from RWTH Aachen University, and his research spans artificial intelligence, machine learning and the mathematical foundations of computer science — from automata and logic to probabilistic and scientific machine learning. He has taught Machine Learning, Automata Theory and Logic at TU Ilmenau and the appliedAI Institute for Europe. Faried maintains open-source scientific libraries, among them AutStr for automatic structures and CJD-Flows for normalizing flows, and contributes to the academic community through research, teaching, mentorship and peer review for NeurIPS (Top Reviewer 2026), ICLR, AAAI and ICML.
