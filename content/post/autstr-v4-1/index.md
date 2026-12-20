@@ -45,7 +45,7 @@ did "there is a least integer" and "there is a greatest finite set" in MSO0.
 
 This affects the string API (`check`, `evaluate`) and the symbolic API on
 word-automatic structures. Sentences of the form ∀x∃y… and outermost universal
-quantifiers were not affected, and neither was the tree engine. The bug was found
+quantifiers were not affected, and neither was the tree engine or presentations with advice. The bug was found
 by the implementation agent while it was adding the linear orders below.
 
 4.0.1 also fixes a crash: `evaluate`, and every symbolic query, containing a
