@@ -40,8 +40,13 @@ a single small framework acts as several tools at once:
 All four are the same underlying object — an *automatic presentation* — viewed
 from different angles.
 
-> **Version 4.0** (August 2026) replaces formula strings with Python expressions,
-> *computes* first-order interpretations (quotients included), and adds level 2
+> **Version 4.1** (December 2026) lets word presentations be queried on the tree
+> engine, adds the automatic linear orders (ℚ, ω*, ζ) and a modulo-counting
+> quantifier, and comes with 4.0.1, a fix for wrong answers on the word engine.
+> See the [release announcement](/post/autstr-v4-1/).
+>
+> **Version 4.0** (August 2026) replaced formula strings with Python expressions,
+> *computes* first-order interpretations (quotients included), and added level 2
 > collapsible pushdown graphs whose **reachability** is first-order definable —
 > the question a Turing machine's configuration graph cannot be asked. See the
 > [release announcement](/post/autstr-v4/).
