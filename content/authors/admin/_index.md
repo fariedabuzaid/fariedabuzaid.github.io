@@ -39,6 +39,8 @@ interests:
   - Probabilistic and Scientific Machine Learning
   - Trustworthy AI
   - Mathematical Foundations of Computer Science
+  - Voice and Conversational AI
+  - Agentic Systems
 
 education:
   - area: PhD Computer Science 
@@ -52,12 +54,19 @@ education:
       url: 'https://logic.rwth-aachen.de/pub/abuzaid/diss.pdf'
   - area: Diploma Computer Science
     institution: RWTH Aachen University
-    date_start: 2010-09-01
-    date_end: 2003-06-30
+    date_start: 2003-06-30
+    date_end: 2010-09-01
     summary: |
       Graduated with honors.
 
 work:
+  - position: Senior AI Researcher
+    company_name: sipgate
+    company_url: 'https://www.sipgate.de/'
+    company_logo: ''
+    date_start: 2025-08-15
+    summary: |
+      Voice and audio AI, conversational AI and agentic systems.
   - position: Senior AI Research Scientist
     company_name: appliedAI Institute for Europe
     company_url: 'https://www.appliedai-institute.de/en/'
@@ -147,6 +156,4 @@ awards:
       Awarded for outstanding exam results.
 
 ---
-Faried Abu Zaid holds a Dr. rer. nat. in Computer Science from RWTH Aachen University and has a distinguished record of research in artificial intelligence, machine learning, and the mathematical foundations of computer science. His experience includes teaching Machine Learning, Automata Theory, and Logic at TU Ilmenau and the appliedAI Institute for Europe. Faried is committed to advancing trustworthy AI and scientific machine learning, and actively contributes to the academic community through research, teaching, and mentorship.
-
-
+Faried Abu Zaid is a Senior AI Researcher at sipgate, where he works on voice and audio AI, conversational AI and agentic systems. He holds a Dr. rer. nat. in Computer Science from RWTH Aachen University, and his research spans artificial intelligence, machine learning and the mathematical foundations of computer science — from automata and logic to probabilistic and scientific machine learning. He has taught Machine Learning, Automata Theory and Logic at TU Ilmenau and the appliedAI Institute for Europe. Faried maintains open-source scientific libraries, among them AutStr for automatic structures and CJD-Flows for normalizing flows, and contributes to the academic community through research, teaching, mentorship and peer review for NeurIPS, ICLR, ICML and AAAI.
