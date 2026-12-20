@@ -20,6 +20,10 @@ image:
 
 content_meta:
   trending: true
+
+# Releases this post announces (read by .github/scripts/release_posts.py)
+releases:
+  - fariedabuzaid/AutStr@v2.0.0
 ---
 
 I'm excited to announce **AutStr 2.0**, a major release of the Python library for

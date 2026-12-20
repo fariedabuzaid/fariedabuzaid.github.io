@@ -21,6 +21,10 @@ image:
 
 content_meta:
   trending: true
+
+# Releases this post announces (read by .github/scripts/release_posts.py)
+releases:
+  - USFlows/cjd-flows@v1.0.0
 ---
 
 I'm happy to announce **CJD-Flows 1.0**, the first stable release of our PyTorch

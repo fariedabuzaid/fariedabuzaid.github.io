@@ -18,6 +18,10 @@ image:
 
 content_meta:
   trending: true
+
+# Releases this post announces (read by .github/scripts/release_posts.py)
+releases:
+  - fariedabuzaid/AutStr@v1.0.1
 ---
 
 I'm excited to announce the release of AutStr, a Python library for symbolic manipulation of infinite mathematical structures using automata theory.
